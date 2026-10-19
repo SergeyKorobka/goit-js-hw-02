@@ -1,3 +1,5 @@
+'use strict';
+
 function checkForSpam(message) {
   const normalizedMessage = message.toLowerCase();
   return (
